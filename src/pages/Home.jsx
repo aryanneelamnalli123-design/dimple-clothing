@@ -1,5 +1,6 @@
 import Hero from "../components/Hero";
 import "../styles/Home.css";
+import { Link } from "react-router-dom";
 
 function Home() {
   return (
@@ -10,31 +11,48 @@ function Home() {
         <h2>Shop By Category</h2>
 
         <div className="category-grid">
-
-          <div className="card">
-            <img src="https://images.unsplash.com/photo-1603252109303-2751441dd157?auto=format&fit=crop&w=600&q=80" alt="Shirts"/>
+          <Link
+            to="/shop?category=men's clothing"
+            className="card"
+            style={{ textDecoration: "none", color: "inherit" }}
+          >
+            <img
+              src="https://images.unsplash.com/photo-1603252109303-2751441dd157?auto=format&fit=crop&w=600&q=80"
+              alt="Premium Shirts"
+            />
             <h3>Premium Shirts</h3>
-          </div>
+          </Link>
 
-          <div className="card">
-            <img src="https://images.unsplash.com/photo-1542291026-7eec264c27ff?auto=format&fit=crop&w=600&q=80" alt="Shoes"/>
+          <Link
+            to="/shop?category=men's clothing"
+            className="card"
+            style={{ textDecoration: "none", color: "inherit" }}
+          >
+            <img
+              src="https://images.unsplash.com/photo-1542291026-7eec264c27ff?auto=format&fit=crop&w=600&q=80"
+              alt="Sneakers"
+            />
             <h3>Sneakers</h3>
-          </div>
+          </Link>
 
-          <div className="card">
-            <img src="https://images.unsplash.com/photo-1523381210434-271e8be1f52b?auto=format&fit=crop&w=600&q=80" alt="Jackets"/>
+          <Link
+            to="/shop?category=women's clothing"
+            className="card"
+            style={{ textDecoration: "none", color: "inherit" }}
+          >
+            <img
+              src="https://images.unsplash.com/photo-1523381210434-271e8be1f52b?auto=format&fit=crop&w=600&q=80"
+              alt="Jackets"
+            />
             <h3>Jackets</h3>
-          </div>
-
+          </Link>
         </div>
       </section>
 
       <section className="why">
-
         <h2>Why Choose Dimple Clothing?</h2>
 
         <div className="why-grid">
-
           <div>
             <h3>Premium Quality</h3>
             <p>Carefully selected fabrics and premium brands.</p>
@@ -49,9 +67,7 @@ function Home() {
             <h3>Best Prices</h3>
             <p>Affordable pricing with exclusive offers.</p>
           </div>
-
         </div>
-
       </section>
     </>
   );
